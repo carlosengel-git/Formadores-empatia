@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Empatia & Cooperação</title>
+    <!-- Vinculação do arquivo de estilos externo -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Link de atalho para acessibilidade via teclado (WCAG 2.4.1) -->
+    <a href="#main-content" class="skip-link">Pular para o conteúdo principal</a>
+
+    <!-- Cabeçalho Principal -->
+    <header role="banner" aria-label="Cabeçalho do Blog">
+        <div class="header-container">
+            <h1>Blog Empatia & Cooperação</h1>
+            <p>Um espaço dedicado a cultivar conexões humanas, escuta ativa e trabalho em equipe.</p>
+        </div>
+    </header>
+
+    <!-- Conteúdo Principal -->
+    <!-- Mude a classe abaixo entre 'layout-coluna', 'layout-cards' ou 'layout-zigue-zague' para testar as 3 opções! -->
+    <main id="main-content" class="layout-coluna" role="main" aria-label="Conteúdo Principal">
+        
+        <!-- Seção 1: Artigo Principal (Empatia) -->
+        <section aria-labelledby="titulo-empatia" class="card-section">
+            <div class="section-content">
+                <h2 id="titulo-empatia">O Poder da Empatia no Dia a Dia</h2>
+                <p>A empatia é a capacidade de se colocar no lugar do outro e compreender seus sentimentos e perspectivas. Quando praticamos a empatia, criamos pontes de diálogo e reduzimos conflitos.</p>
+            </div>
+
+            <div class="section-media">
+                <img src="https://images.unsplash.com/photo-1582213782179-e0d53f98f2ca?w=600" 
+                     alt="Várias pessoas unindo as mãos no centro em sinal de cooperação e união" 
+                     width="600" 
+                     height="400"
+                     loading="lazy">
+            </div>
+
+            <div class="section-footer">
+                <p>Para saber mais sobre o impacto da empatia nas relações humanas, leia o artigo completo na 
+                    <a href="https://pt.wikipedia.org/wiki/Empatia" target="_blank" rel="noopener noreferrer" aria-label="Wikipédia sobre Empatia (abre em nova aba)">Wikipédia sobre Empatia</a>.
+                </p>
+            </div>
+        </section>
+
+        <!-- Seção 2: Dicas de Cooperação -->
+        <section aria-labelledby="titulo-cooperacao" class="card-section">
+            <div class="section-content">
+                <h2 id="titulo-cooperacao">Como Praticar a Cooperação</h2>
+                <p>Pequenas atitudes diárias ajudam a construir um ambiente cooperativo e acolhedor:</p>
+            </div>
+
+            <div class="section-list">
+                <ul>
+                    <li><strong>Escuta ativa:</strong> Ouça com atenção sem interromper quem está falando.</li>
+                    <li><strong>Ofereça ajuda:</strong> Esteja atento às necessidades das pessoas ao seu redor.</li>
+                    <li><strong>Compartilhe conhecimento:</strong> Ensinar o que você sabe fortalece o grupo.</li>
+                    <li><strong>Celebre conquistas coletivas:</strong> Reconheça o esforço de todos na equipe.</li>
+                </ul>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Rodapé -->
+    <footer role="contentinfo" aria-label="Rodapé da página">
+        <div class="footer-container">
+            <p>Confira mais conteúdos sobre desenvolvimento pessoal em 
+                <a href="https://www.google.com" target="_blank" rel="noopener noreferrer" aria-label="Nosso Portal de Recursos (abre em nova aba)">Nosso Portal de Recursos</a>.
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
